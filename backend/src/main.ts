@@ -26,6 +26,10 @@ app.use(morgan("combined",{
     stream: {write: (message:string) => logger.info(message.trim())}
 }));
 
+app.get("/",(req,res) => {
+    res.send({message: "Welcome to IntegraFi"})
+});
+
 const server = app.listen(port, () => {
     logger.info(`Listening at http://localhost:${port}`);
 });
