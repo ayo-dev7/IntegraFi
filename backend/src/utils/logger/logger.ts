@@ -33,7 +33,7 @@ const level = () => {
     const env = process.env.NODE_ENV || "development";
     const isDevelopment = env === "development";
     return isDevelopment ? "debug" : "warn";
-}
+};
 
 // Tell winston we want to add colors
 winston.addColors(colors);
@@ -57,7 +57,7 @@ const transports = [
     new winston.transports.File({
         filename: path.join(__dirname,"../../logs/combined.log")
     })
-]
+];
 
 // Create logger instance
 export const logger = winston.createLogger({
