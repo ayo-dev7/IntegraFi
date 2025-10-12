@@ -27,7 +27,7 @@ app.use(morgan("combined",{
 }));
 
 app.get("/",(req,res) => {
-    res.send({message: "Welcome to IntegraFi"});
+    res.send({message: "Welcome to IntegraFi - Your AI Financial Guide"});
 });
 
 const server = app.listen(port, () => {
