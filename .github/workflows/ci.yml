@@ -36,7 +36,9 @@ jobs:
               run: npm run lint -- --max-warnings=0
 
             - name: Build backend image
-              run: docker build -f Dockerfile.dev -t backend ./backend
+              working-directory: ./backend
+              run: docker build -f Dockerfile.dev -t backend .
             
             - name: Build frontend image
-              run: docker build -f Dockerfile.dev -t frontend ./frontend
+              working-directory: ./frontend
+              run: docker build -f Dockerfile.dev -t frontend .
