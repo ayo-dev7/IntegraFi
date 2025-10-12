@@ -53,7 +53,7 @@ jobs:
 
             - name: Add EC2 host to known hosts
               run: |
-                mkdir -p ~/.ssh
+                mkdir -p ~/.ssh 
                 ssh-keyscan -H "EC2_HOST" >> ~/.ssh/known_hosts
               env:
                 EC2_HOST: ${{ secrets.EC2_HOST }}
